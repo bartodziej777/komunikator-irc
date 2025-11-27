@@ -1,0 +1,5 @@
+C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ircc.dir
+C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ircc_autogen_timestamp_deps.dir
+C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Release/CMakeFiles/ircc_autogen.dir

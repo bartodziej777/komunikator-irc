@@ -1,0 +1,5 @@
+/Users/bartlomiej/irc-client/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/ircc.dir
+/Users/bartlomiej/irc-client/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/bartlomiej/irc-client/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/bartlomiej/irc-client/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/ircc_autogen_timestamp_deps.dir
+/Users/bartlomiej/irc-client/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/ircc_autogen.dir

@@ -1,0 +1,19 @@
+# ninja log v6
+8	110	7853705853446723	ircc_autogen/timestamp	5a9f3aaa502e2de9
+8	110	7853705853446723	C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/ircc_autogen/timestamp	5a9f3aaa502e2de9
+786	2463	7853699269708489	CMakeFiles/ircc.dir/ircc_autogen/mocs_compilation.cpp.obj	d1463f6c0df8a657
+8	110	7853705853446723	ircc_autogen/mocs_compilation.cpp	5a9f3aaa502e2de9
+8	110	7853705853446723	C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/ircc_autogen/mocs_compilation.cpp	5a9f3aaa502e2de9
+819	2168	7853699270040831	CMakeFiles/ircc.dir/client.cpp.obj	6dc8ef47e1735c1b
+793	2375	7853699269788891	CMakeFiles/ircc.dir/main.cpp.obj	eb647151293066a3
+113	1554	7853705854499942	CMakeFiles/ircc.dir/chatwindow.cpp.obj	1a8d3c34e70cd53d
+111	1589	7853705854479932	CMakeFiles/ircc.dir/mainwindow.cpp.obj	dcfc8c2a6ac0c7ab
+1589	1781	7853705869260933	ircc.exe	e09ab6661aafbd84
+116	158	7853705854529969	CMakeFiles/ircc.dir/server.cpp.obj	57c849bbbdc76d1b
+7	109	7853718494584376	ircc_autogen/timestamp	5a9f3aaa502e2de9
+7	109	7853718494584376	ircc_autogen/mocs_compilation.cpp	5a9f3aaa502e2de9
+7	109	7853718494584376	C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/ircc_autogen/timestamp	5a9f3aaa502e2de9
+7	109	7853718494584376	C:/Users/Piotrek/Downloads/irc-client/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/ircc_autogen/mocs_compilation.cpp	5a9f3aaa502e2de9
+113	1596	7853718495644141	CMakeFiles/ircc.dir/chatwindow.cpp.obj	1a8d3c34e70cd53d
+110	1619	7853718495614853	CMakeFiles/ircc.dir/mainwindow.cpp.obj	dcfc8c2a6ac0c7ab
+1619	1810	7853718510702176	ircc.exe	da84e28c3ee8013c
