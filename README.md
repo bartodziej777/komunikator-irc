@@ -76,7 +76,7 @@ Uruchomienie klienta
 ./irc_client
 ```
 
-b) obsługa projektu
+b) obsługa projektu 
 
 Po uruchomieniu pliku wykonywalnego klienta pokazuje się okno programu z polami nazwa użytkownika, adresu oraz portu serwera, które trzeba odpowiedni uzupełnić i nacisnąć przycisk w celu nawiązania połączenia. Dalsza obsługa komunikacji odbywa się za pomocą poleceń tekstowych.
 
